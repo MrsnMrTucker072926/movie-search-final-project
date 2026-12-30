@@ -1,0 +1,24 @@
+/* Movie Search - simple, big buttons, works on phone + computer */
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #111; color: #fff; }
+nav { background: #222; padding: 16px; text-align: center; }
+main { max-width: 900px; margin: 0 auto; padding: 16px; }
+.search-row { display: flex; gap: 8px; margin-bottom: 12px; }
+#searchInput { flex: 1; font-size: 20px; padding: 14px; border-radius: 10px; border: none; }
+#searchBtn { font-size: 20px; padding: 14px 20px; border-radius: 10px; border: none; background: #e50914; color: #fff; }
+#filter { font-size: 18px; padding: 12px; border-radius: 10px; margin: 8px 0 16px; width: 100%; }
+#loading { font-size: 22px; text-align: center; padding: 20px; }
+#results { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+.movie-card { background: #222; border-radius: 12px; padding: 10px; text-align: center; }
+.movie-card img { width: 100%; border-radius: 8px; }
+footer { text-align: center; padding: 20px; color: #aaa; }
+@media (max-width: 600px) {
+  #results { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+}
+
+/* Futuristic orange + pink */
+body{background:radial-gradient(circle at top,#2b0a2e,#0d0518 60%)}
+nav{background:linear-gradient(90deg,#ff7a00,#ff2e88);box-shadow:0 0 30px #ff2e88}
+#searchBtn{background:linear-gradient(90deg,#ff7a00,#ff2e88);box-shadow:0 0 20px #ff7a00;font-weight:bold}
+#searchInput,#filter{background:#1c0f2e;color:#fff;border:2px solid #ff7a00}
+.movie-card{background:#1c0f2e;border:2px solid #ff2e88;box-shadow:0 0 18px rgba(255,122,0,.55)}
