@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><h1>🎬 Movie Search</h1></nav>
+<main>
+<div class="search-row">
+<input id="searchInput" type="text" placeholder="Type a movie... batman">
+<button id="searchBtn">Search</button>
+</div>
+<label for="filter">Sort by:</label>
+<select id="filter">
+<option value="az">Alphabetical A to Z</option>
+<option value="za">Alphabetical Z to A</option>
+<option value="newest">Newest to oldest</option>
+<option value="oldest">Oldest to newest</option>
+</select>
+<div id="loading" style="display:none;">Loading... ⏳</div>
+<div id="results"></div>
+</main>
+<footer><p>Built by Chris</p></footer>
+<script src="index.js"></script>
+</body>
+</html>
