@@ -7,7 +7,7 @@
 // 1) Your OMDb API key goes here.
 // Get a free key at omdbapi.com, paste it between the quotes.
 // Never share this key in chat.
-const API_KEY = "PASTE_YOUR_OMDB_KEY_HERE";
+const API_KEY = "c47363e7";
 
 // 2) Grab the parts of the page we need.
 // TODO: check your index.html for the real id names.
